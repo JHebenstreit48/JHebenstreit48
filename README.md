@@ -87,7 +87,7 @@ Unofficial fan-made car database and progress tracker for _Asphalt Legends Unite
 - v3.0 redesign with responsive desktop and phone layouts (tablet and laptop in progress)
 
 **Stack:** React · TypeScript · Node.js · Firebase · SCSS · Mapbox GL JS · Netlify  
-🌐 [Live Site](https://asphalt-legends-tracker.netlify.app/) · 📁 [Repository](https://github.com/JHebenstreit48/asphalt-legends-unite-react)
+🌐 [Live Site](https://asphalt-legends-tracker.netlify.app/) · 📁 [Front End](https://github.com/JHebenstreit48/alu-tracker-front-end) · 📁 [Data Back End](https://github.com/JHebenstreit48/asphalt-legends-unite-react)
 
 ### 🔖 DevScriptStax and the Notes Sites
 
@@ -95,10 +95,10 @@ My first project. DevScriptStax began as a GitHub Pages notes site and grew into
 
 | Site | Topic | Links |
 |------|-------|-------|
-| DevScriptStax | Full-stack web development | [Live](https://devscriptstax.netlify.app/) · [Repo](https://github.com/JHebenstreit48/DevScriptStax) |
-| NetNotes | Networking, Cisco, and security | [Live](https://netnotes.netlify.app/) · [Repo](https://github.com/JHebenstreit48/NetNotes) |
-| PixelProse | Game development | [Live](https://pixelprose.netlify.app/) · [Repo](https://github.com/JHebenstreit48/PixelProse) |
-| AppFoundry | Mobile app and mobile game development | [Live](https://appfoundry.netlify.app/) · [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
+| DevScriptStax | Full-stack web development | [Live](https://devscriptstax.netlify.app/) · [Front End](https://github.com/JHebenstreit48/DevScriptStax) · [Back End](https://github.com/JHebenstreit48/DevScriptStax-API) |
+| NetNotes | Networking, Cisco, and security | [Live](https://netnotes.netlify.app/) · [Front End](https://github.com/JHebenstreit48/NetNotes) · [Back End](https://github.com/JHebenstreit48/NetNotes-API) |
+| PixelProse | Game development | [Live](https://pixelprose.netlify.app/) · [Front End](https://github.com/JHebenstreit48/PixelProse) · [Back End](https://github.com/JHebenstreit48/PixelProse-API) |
+| AppFoundry | Mobile app and mobile game development | [Live](https://appfoundry.netlify.app/) · [Front End](https://github.com/JHebenstreit48/AppFoundry) · [Back End](https://github.com/JHebenstreit48/AppFoundry-API) |
 
 📁 [Notes-Projects-Umbrella-Hub](https://github.com/JHebenstreit48/Notes-Projects-Umbrella-Hub): one place that links all four notes projects and their repos.
 
@@ -108,11 +108,11 @@ My first project. DevScriptStax began as a GitHub Pages notes site and grew into
 
 | Project | Description | Stack | Links |
 |---------|-------------|-------|-------|
-| Code and Circuit Forge | My portfolio, including an Early Projects section with original v1 sites | React, TypeScript, SCSS, Firebase | [Live](https://code-and-circuit-forge.netlify.app/) · [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
-| LuxLot Ledger | Vehicle reference database with spec comparison | Angular, TypeScript, Firebase | [Live](https://luxlot-ledger.netlify.app/) · [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
-| Pixel Halide Studios | Full-stack photography portfolio with five galleries | Next.js, TypeScript, SCSS, Firebase | [Live](https://pixel-halide-studios.netlify.app/) · [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
-| Steel & Shutter | Automotive photography portfolio | Angular, TypeScript, SCSS | [Live](https://steel-and-shutter.netlify.app/) · [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
-| ScriptStax Cards | Flashcard app prototype | React Native, Expo (SDK 58) | [Repo](https://github.com/JHebenstreit48/REPO-NAME) |
+| Code and Circuit Forge | My portfolio, including an Early Projects section with original v1 sites | React, TypeScript, SCSS, Firebase | [Live](https://code-and-circuit-forge.netlify.app/) · [Repo](https://github.com/JHebenstreit48/Code-And-Circuit-Forge) |
+| LuxLot Ledger | Vehicle reference database with spec comparison | Angular, TypeScript, Firebase | [Live](https://luxlot-ledger.netlify.app/) · [Front End](https://github.com/JHebenstreit48/LuxLot-Ledger-front-end) · [Back End](https://github.com/JHebenstreit48/LuxLot-Ledger-Back-end) |
+| Pixel Halide Studios | Full-stack photography portfolio with five galleries | Next.js, TypeScript, SCSS, Firebase | [Live](https://pixel-halide-studios.netlify.app/) · [Repo](https://github.com/JHebenstreit48/pixel-halide-studios-frontend) |
+| Steel & Shutter | Automotive photography portfolio | Angular, TypeScript, SCSS | [Live](https://steel-and-shutter.netlify.app/) · [Repo](https://github.com/JHebenstreit48/Steel-And-Shutter) |
+| ScriptStax Cards | Flashcard app prototype | React Native, Expo (SDK 58) | [Front End](https://github.com/JHebenstreit48/ScriptStax-Cards-Front-End) |
 
 ---
 
